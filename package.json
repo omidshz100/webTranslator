@@ -1,0 +1,29 @@
+{
+  "name": "ai-web-translator",
+  "version": "1.0.0",
+  "description": "Chrome extension to translate web pages to Persian using AI",
+  "main": "manifest.json",
+  "scripts": {
+    "build": "echo 'No build process needed for Chrome extension'",
+    "test": "echo 'No tests configured'",
+    "lint": "echo 'Linting not configured'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "translation",
+    "ai",
+    "persian",
+    "farsi",
+    "openrouter",
+    "gpt",
+    "claude"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "your-repository-url"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
